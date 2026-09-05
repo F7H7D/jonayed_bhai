@@ -2,7 +2,7 @@ a = 9 #this is an integer ('int')
 b = 4.0 #this is a float ('float')
 c = "ami fahad" #this is a String ('str')
 d = True # this is a boolean expression = 1
-f = False # this is too = 0
+f = False # this is boolean expression too = 0
 
 # python is a liner programming that means it compiles line by line 
 
@@ -18,16 +18,30 @@ print(type(c)) # this programme will print the datatype of variable a , it will 
 
 # then we will learn about concatination - concatination means combine something together exmple:
 
-print(a+b) # it will print the combine value of those variable 
+print(a+b) # it will print the combined value of those variable 
+print(a-b) # it will print the substracted value of those variable
+print(a*b) # it will print the multiplicated value of those variable
+print(a/b) # it will print the divided value of those variable
+print(a%b) # it will give the remainder 
 
-# we will learn about the limitation of concatination
+''' what is remainder :
+    the leftover amount that cannot be divided evenly into whole groups.
+    like 
+    4 | 9 | 2
+      | 8 |
+      _____
+         1
+    here the remainder is 1 so print(a%b)  ==  1
+'''
+
+
 
 # first of all we cannot use boolean expression to combine something with
 
-#bol_plus = 2
-bol_plus = True + True + False
+#bool_plus = 2
+bool_plus = True + True + False
 
 #True = 1 ar False = 0 
-print(bool(bol_plus))
+print(bool_plus)
 
 
